@@ -7,28 +7,28 @@
       "data_intr_time": 600,
       "data": [
         {
-          "date": "20261129032620",
+          "date": "20261129084620",
           "power_voltage": "12.0",
           "sensu15xx": {
-            "temp": 4.2,
+            "temp": 4.9,
             "cumtemp": 5421.4,
-            "humi": 92.0,
-            "uv": 0,
-            "uvi": 0,
-            "illumi": 0.0,
+            "humi": 90.0,
+            "uv": 240,
+            "uvi": 1,
+            "illumi": 17274.0,
             "rain": 0.0,
-            "rain_1h": 0.5,
-            "rain_24h": 4.5,
-            "rain_bgn": 4.5,
-            "wind_dir": 146,
-            "wind_dir_str": "南東",
-            "wind_speed": 1.2,
-            "max_wind_speed": 3.0,
-            "wbgt": 4,
+            "rain_1h": 0.0,
+            "rain_24h": 4.8,
+            "rain_bgn": 4.8,
+            "wind_dir": 229,
+            "wind_dir_str": "南西",
+            "wind_speed": 0.7,
+            "max_wind_speed": 2.0,
+            "wbgt": 5,
             "wbgt_str": "ほぼ安全"
           },
-          "atmos": 1001,
-          "sea_level_pressure": 1018
+          "atmos": 1008,
+          "sea_level_pressure": 1025
         }
       ]
     }
