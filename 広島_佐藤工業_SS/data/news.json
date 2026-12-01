@@ -1,8 +1,14 @@
 {
   "homepage": "https://www.satokogyo.co.jp/",
   "source": "https://www.satokogyo.co.jp/news/",
-  "fetchedAt": "2026-11-27T10:41:02.773Z",
+  "fetchedAt": "2026-12-01T07:11:29.471Z",
   "items": [
+    {
+      "title": "年末年始休業日のお知らせ",
+      "date": "2026年12月01日",
+      "category": "お知らせ",
+      "url": "https://www.satokogyo.co.jp/news/detail.php?id=436"
+    },
     {
       "title": "『社会環境報告書2026』を発行しました",
       "date": "2026年11月27日",
@@ -14,12 +20,6 @@
       "date": "2026年11月26日",
       "category": "トピックス",
       "url": "https://www.satokogyo.co.jp/news/detail.php?id=434"
-    },
-    {
-      "title": "佐藤工業のインフラツアー、鬼怒川上流ダム群の見学ツアーを催行しました",
-      "date": "2026年11月17日",
-      "category": "トピックス",
-      "url": "https://www.satokogyo.co.jp/news/detail.php?id=433"
     }
   ]
 }
